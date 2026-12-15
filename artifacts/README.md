@@ -1,3 +1,6 @@
-# Artifacts
+# 声作 · 界面验证记录
 
-开发构建与视觉回归证据保存在此目录。`visual-regression/baseline` 是 Phase 1 首次基线。
+- [视觉基线](visual-regression/baseline/)：最初版本的标准与 DPI 检查报告，供回归比较。
+- [体验审查](ux-audit/)：克隆流程、界面文案等专项记录。
+
+这里是历史开发资料，不是安装包。需要试用软件，请看[下载与启动](../README.md)。

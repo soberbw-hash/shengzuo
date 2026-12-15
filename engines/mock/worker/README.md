@@ -1,3 +1,5 @@
-# Mock worker
+# 模拟引擎 · 进程说明
 
-The Mock Engine runs in the Electron main process for Phase 1. A real worker transport is intentionally not implemented.
+Mock 直接在 Electron 主进程内运行，没有独立的推理进程，也不通过真实的 Worker 通道通信。排查真实模型启动问题时，请先确认当前选择的引擎。
+
+[模拟运行环境](../runtime/README.md) · [回到声作](../../../README.md)
