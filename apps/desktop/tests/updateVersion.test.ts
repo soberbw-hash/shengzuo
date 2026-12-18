@@ -21,7 +21,7 @@ void test("update result prefers the Windows portable ZIP", () => {
     {
       tagName: "v1.0.1",
       name: "声作 1.0.1",
-      htmlUrl: "https://github.com/soberbw-hash/shengzuo/releases/tag/v1.0.1",
+      htmlUrl: "https://github.com/soberbw/shengzuo/releases/tag/v1.0.1",
       assets: [
         { name: "source.zip", downloadUrl: "https://example.test/source.zip" },
         {

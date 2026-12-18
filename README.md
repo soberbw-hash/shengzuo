@@ -4,7 +4,7 @@
 
 **在 Windows 本机给口播、长旁白和多人对白配音。** 客户把「周五见」改成了「周六见」？回到原项目改那一句，保留能复用的录音，再导出整条音轨。
 
-**[下载 Windows 便携版](https://github.com/soberbw-hash/shengzuo/releases/latest)** · [选择模型](#四款模型怎么选) · [隐私说明](PRIVACY.md) · [许可与版权](#许可与版权)
+**[下载 Windows 便携版](https://github.com/soberbw/shengzuo/releases/latest)** · [选择模型](#四款模型怎么选) · [隐私说明](PRIVACY.md) · [许可与版权](#许可与版权)
 
 ![声作的配音工作区](docs/images/声作-界面预览.png)
 

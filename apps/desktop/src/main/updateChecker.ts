@@ -5,9 +5,9 @@ import type { AppUpdateCheckResult } from "@ai-voice-studio/shared-types";
 import { createUpdateCheckResult, type ReleaseSummary } from "./updateVersion";
 
 export const RELEASES_PAGE_URL =
-  "https://github.com/soberbw-hash/shengzuo/releases/latest";
+  "https://github.com/soberbw/shengzuo/releases/latest";
 const LATEST_RELEASE_API_URL =
-  "https://api.github.com/repos/soberbw-hash/shengzuo/releases/latest";
+  "https://api.github.com/repos/soberbw/shengzuo/releases/latest";
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null;
@@ -22,7 +22,7 @@ const readRelease = (value: unknown): ReleaseSummary => {
   if (
     typeof tagName !== "string" ||
     typeof htmlUrl !== "string" ||
-    !htmlUrl.startsWith("https://github.com/soberbw-hash/shengzuo/releases/")
+    !htmlUrl.startsWith("https://github.com/soberbw/shengzuo/releases/")
   ) {
     throw new UpdateServiceError("更新信息内容不完整。");
   }
@@ -36,7 +36,7 @@ const readRelease = (value: unknown): ReleaseSummary => {
           typeof assetName !== "string" ||
           typeof downloadUrl !== "string" ||
           !downloadUrl.startsWith(
-            "https://github.com/soberbw-hash/shengzuo/releases/download/",
+            "https://github.com/soberbw/shengzuo/releases/download/",
           )
         ) {
           return [];

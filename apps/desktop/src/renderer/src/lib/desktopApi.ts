@@ -319,7 +319,7 @@ const browserApi: DesktopApi = {
         currentVersion: APP_VERSION,
         latestVersion: APP_VERSION,
         releaseName: `声作 ${APP_VERSION}`,
-        releaseUrl: "https://github.com/soberbw-hash/shengzuo/releases/latest",
+        releaseUrl: "https://github.com/soberbw/shengzuo/releases/latest",
       }),
     openUpdatesPage: () => Promise.resolve(true),
     exportDiagnostics: () => Promise.resolve({ canceled: true }),
